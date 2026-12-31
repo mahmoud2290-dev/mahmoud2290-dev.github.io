@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mahmoud2290_dev.speedafops",
+    "sha256_cert_fingerprints": ["73:B6:5B:76:DE:64:2C:CD:19:C1:AF:43:77:61:DB:7F:2A:C4:50:47:76:9D:26:78:DF:8F:07:CB:81:F4:DE:6A"]
+  }
+}]
